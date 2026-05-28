@@ -1,0 +1,11 @@
+103.0
+4.0
+10.0
+8.0
+
+ ------- Resultado ---------
+Nome do aluno: Severino
+
+Menor nota: 4.0
+maior nota: 103.0
+Media: 31.25

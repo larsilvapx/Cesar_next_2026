@@ -1,0 +1,3 @@
+teste aleatório
+para ler arquivo 
+em linhas
